@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>test vitrine</title></head><body style="margin:0">
+<iframe id="f" src="/index.html" style="width:1300px;height:1200px;border:0"></iframe>
+<pre id="out">en cours…</pre>
+<script>
+/* Note : sous --virtual-time-budget, Chrome termine les animations CSS
+   instantanément. On ne peut donc pas mesurer ici qu'un véhicule reste 5,2 s à
+   l'écran — c'est une garantie du navigateur. Ce test vérifie le mécanisme :
+   l'horloge est armée avec la bonne durée, « is-paused » la gèle, et sa fin
+   fait avancer le défilé. */
+var out = [];
+function ok(n, c, d) { out.push((c ? 'OK   ' : 'ECHEC') + ' | ' + n + (d ? ' | ' + d : '')); }
+
+document.getElementById('f').addEventListener('load', function () {
+  var w = this.contentWindow, d = w.document;
+  var vit = d.querySelector('[data-showcase]');
+  var slides = [].slice.call(d.querySelectorAll('.showcase__slide'));
+  var clock = vit.querySelector('.showcase__clock');
+  function visible() { return slides.findIndex(function (s) { return s.classList.contains('is-shown'); }); }
+  function finPalier() {
+    clock.dispatchEvent(new w.AnimationEvent('animationend', { animationName: 'vitrine-palier', bubbles: true }));
+  }
+
+  setTimeout(function () {
+    ok('5 véhicules dans la vitrine', slides.length === 5, slides.length + ' vignettes');
+    ok('un seul visible au départ', d.querySelectorAll('.showcase__slide.is-shown').length === 1 && visible() === 0);
+    ok('seule la vignette active est atteignable au clavier',
+       slides.filter(function (s) { return s.tabIndex === 0; }).length === 1);
+
+    // plus aucun indicateur de défilement, et plus de bande sous la scène
+    ok('aucune barre de progression', d.querySelectorAll('.showcase__bar, .showcase__tab, .showcase__fill').length === 0,
+       d.querySelectorAll('.showcase__bar, .showcase__tab, .showcase__fill').length + ' éléments');
+    var fondVitrine = w.getComputedStyle(vit).backgroundColor;
+    var fondScene = w.getComputedStyle(d.querySelector('.showcase__stage')).backgroundColor;
+    ok('le fond est celui des photos', fondVitrine === fondScene, fondVitrine + ' vs ' + fondScene);
+    ok('la vitrine ne dépasse pas la scène',
+       Math.abs(vit.getBoundingClientRect().height - d.querySelector('.showcase__stage').getBoundingClientRect().height) < 1,
+       vit.getBoundingClientRect().height + ' vs ' + d.querySelector('.showcase__stage').getBoundingClientRect().height);
+
+    var attendu = new Intl.NumberFormat('fr-FR').format(33000000) + ' FCFA';
+    var lu = d.querySelector('.showcase__tag b').textContent;
+    ok('le prix vient des données', lu === attendu, lu);
+    ok('le nom et l\'état sont sur la vignette',
+       /Haval Tank 500 · Sur commande/.test(d.querySelector('.showcase__tag > span').textContent));
+
+    // l'horloge, seule pièce qui fait avancer le défilé
+    var cs = w.getComputedStyle(clock);
+    ok('l\'horloge est armée', !!clock && cs.animationName === 'vitrine-palier', cs.animationName);
+    ok('durée du palier conforme', cs.animationDuration === '5.2s', cs.animationDuration);
+    ok('l\'horloge reste invisible et inerte',
+       cs.pointerEvents === 'none' && clock.getBoundingClientRect().width <= 1,
+       cs.pointerEvents + ', ' + clock.getBoundingClientRect().width + 'px');
+
+    finPalier();
+    ok('la fin du palier passe au suivant', visible() === 1, 'vignette ' + visible());
+    finPalier(); finPalier(); finPalier();
+    ok('le défilé enchaîne', visible() === 4, 'vignette ' + visible());
+    finPalier();
+    ok('le défilé boucle', visible() === 0, 'vignette ' + visible());
+
+    // la pause gèle l'horloge : plus rien ne peut arriver à son terme
+    vit.dispatchEvent(new w.PointerEvent('pointerenter', { bubbles: false }));
+    ok('le survol met en pause', vit.classList.contains('is-paused'));
+    ok('l\'horloge est gelée', w.getComputedStyle(clock).animationPlayState === 'paused');
+    vit.dispatchEvent(new w.PointerEvent('pointerleave', { bubbles: false }));
+    ok('le départ du pointeur relance',
+       !vit.classList.contains('is-paused') && w.getComputedStyle(clock).animationPlayState === 'running');
+
+    // plusieurs causes de pause se cumulent : lever la dernière ne débloque pas tout
+    vit.dispatchEvent(new w.PointerEvent('pointerenter', { bubbles: false }));
+    vit.dispatchEvent(new w.Event('touchstart', { bubbles: true }));
+    vit.dispatchEvent(new w.PointerEvent('pointerleave', { bubbles: false }));
+    ok('une fois touchée, elle reste à l\'arrêt', vit.classList.contains('is-paused'));
+
+    ok('la vignette ouvre une fiche', !!slides[visible()].dataset.vehicle, slides[visible()].dataset.vehicle);
+
+    document.getElementById('out').textContent = out.join('\n');
+  }, 400);
+});
+</script></body></html>

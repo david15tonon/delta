@@ -1,0 +1,1622 @@
+{
+ "url": "index.html",
+ "at": "2026-11-14T13:33:05.464Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.99,
+    0.52,
+    0.83,
+    0.71,
+    0.66,
+    0.74,
+    0.7,
+    0.8,
+    0.76,
+    0.87,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 53,
+    "css": 1,
+    "transitions": 52,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 9969,
+     "screens": 11.1,
+     "words": 1087,
+     "img": 66,
+     "video": 1,
+     "canvas": 0,
+     "svg": 13,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 59,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "haval-tank500.webp",
+      "haval-h9.webp",
+      "gw-poer.webp",
+      "gw-poer.webp",
+      "haval-h9.webp",
+      "haval-tank500.webp",
+      "jac-t8-essence.webp",
+      "jac-t8-diesel.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "25 véhicules au PK4",
+     "words": 4,
+     "chars": 19,
+     "lines": 2,
+     "size": 83.5,
+     "vw": 5.8,
+     "font": "Manrope",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.39,
+     "top": 288,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "25 véhicules au PK4",
+     "words": 4,
+     "lines": 2,
+     "size": 83.5,
+     "font": "Manrope"
+    },
+    "headings": [
+     {
+      "text": "25 véhicules au PK4",
+      "words": 4,
+      "chars": 19,
+      "lines": 2,
+      "size": 83.5,
+      "vw": 5.8,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 288,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Tout le parc du PK4, d’un seul coup d’œil",
+      "words": 9,
+      "chars": 41,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 1095,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Budget maximum, en francs CFA Jusqu’à 33 000 000 FCFA",
+      "words": 10,
+      "chars": 53,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 1202,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Onze marques, un seul interlocuteur",
+      "words": 5,
+      "chars": 35,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.97,
+      "top": 4899,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Un véhicule acheté ici reste suivi ici",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 6032,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Un showroom, une équipe, depuis dix-sept ans",
+      "words": 7,
+      "chars": 44,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.4,
+      "top": 7157,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Deux clients, en leurs mots",
+      "words": 5,
+      "chars": 27,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 600,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.97,
+      "top": 7959,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "D",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.04,
+      "top": 8312,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "On vous rappelle depuis le PK4",
+      "words": 6,
+      "chars": 30,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 8848,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Venir au showroom",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.21,
+      "top": 9685,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Delta Motors",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 112,
+      "vw": 7.8,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 9763,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "DM Sans",
+       "share": 0.81,
+       "mono": false
+      },
+      {
+       "family": "Manrope",
+       "share": 0.19,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      19,
+      24,
+      28,
+      38,
+      84,
+      112
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "DM Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 19.8
+     },
+     "measureChars": 51,
+     "max": {
+      "size": 112,
+      "vw": 7.8,
+      "font": "Manrope",
+      "text": "Delta Motors"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.08,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f2f3f5",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0a0a0a",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#f2f3f5",
+       "top": 148,
+       "hsl": {
+        "h": 220,
+        "s": 0.13,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 6999,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#005caf",
+       "top": 8594,
+       "hsl": {
+        "h": 208,
+        "s": 1,
+        "l": 0.34
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a0a0a",
+       "share": 0.42
+      },
+      {
+       "color": "#5a6068",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.17
+      },
+      {
+       "color": "#d9dcdf",
+       "share": 0.16
+      },
+      {
+       "color": "#003b70",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#5a6068"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 16,
+     "inHero": 4,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au parc",
+      "+229 01 96 11 73 24",
+      "Voir le parc",
+      "Écrire à un conseiller"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 55,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 783
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.18
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 936,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "dm sans",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.98,
+    0.64,
+    0.73,
+    0.76,
+    0.79,
+    0.73,
+    1,
+    0.73,
+    0.93,
+    0.81,
+    0.93,
+    1
+   ],
+   "motion": {
+    "elements": 51,
+    "css": 1,
+    "transitions": 50,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 11829,
+     "screens": 11.6,
+     "words": 1087,
+     "img": 66,
+     "video": 1,
+     "canvas": 0,
+     "svg": 13,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 59,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "haval-tank500.webp",
+      "haval-h9.webp",
+      "gw-poer.webp",
+      "gw-poer.webp",
+      "haval-h9.webp",
+      "haval-tank500.webp",
+      "jac-t8-essence.webp",
+      "jac-t8-diesel.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "25 véhicules au PK4",
+     "words": 4,
+     "chars": 19,
+     "lines": 1,
+     "size": 84.5,
+     "vw": 11,
+     "font": "Manrope",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 181,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "25 véhicules au PK4",
+     "words": 4,
+     "lines": 1,
+     "size": 84.5,
+     "font": "Manrope"
+    },
+    "headings": [
+     {
+      "text": "25 véhicules au PK4",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 84.5,
+      "vw": 11,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 181,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Tout le parc du PK4, d’un seul coup d’œil",
+      "words": 9,
+      "chars": 41,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 1361,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Budget maximum, en francs CFA Jusqu’à 33 000 000 FCFA",
+      "words": 10,
+      "chars": 53,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.68,
+      "top": 1521,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Onze marques, un seul interlocuteur",
+      "words": 5,
+      "chars": 35,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 5924,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Un véhicule acheté ici reste suivi ici",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 7256,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Un showroom, une équipe, depuis dix-sept ans",
+      "words": 7,
+      "chars": 44,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 8463,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Deux clients, en leurs mots",
+      "words": 5,
+      "chars": 27,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 600,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 9385,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "D",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 9909,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "On vous rappelle depuis le PK4",
+      "words": 6,
+      "chars": 30,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 10356,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Delta Motors",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.5,
+      "top": 11453,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Venir au showroom",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 11625,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "DM Sans",
+       "share": 0.81,
+       "mono": false
+      },
+      {
+       "family": "Manrope",
+       "share": 0.19,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      16,
+      17,
+      20,
+      27,
+      28,
+      69,
+      85
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "DM Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 19.8
+     },
+     "measureChars": 63,
+     "max": {
+      "size": 84.5,
+      "vw": 11,
+      "font": "Manrope",
+      "text": "25 véhicules au PK4"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.08,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f2f3f5",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0a0a0a",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#f2f3f5",
+       "top": 488,
+       "hsl": {
+        "h": 220,
+        "s": 0.13,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 488,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#005caf",
+       "top": 10102,
+       "hsl": {
+        "h": 208,
+        "s": 1,
+        "l": 0.34
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a0a0a",
+       "share": 0.42
+      },
+      {
+       "color": "#5a6068",
+       "share": 0.19
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.17
+      },
+      {
+       "color": "#d9dcdf",
+       "share": 0.16
+      },
+      {
+       "color": "#003b70",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#5a6068"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 16,
+     "inHero": 4,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au parc",
+      "+229 01 96 11 73 24",
+      "Voir le parc",
+      "Écrire à un conseiller"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 54,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 10830
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.34
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 1277,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "dm sans",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.99,
+    0.76,
+    0.65,
+    0.69,
+    0.69,
+    0.66,
+    0.78,
+    1,
+    0.83,
+    0.89,
+    0.89,
+    0.86
+   ],
+   "motion": {
+    "elements": 48,
+    "css": 1,
+    "transitions": 47,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 12478,
+     "screens": 14.8,
+     "words": 1060,
+     "img": 66,
+     "video": 1,
+     "canvas": 0,
+     "svg": 13,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 31,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "haval-tank500.webp",
+      "haval-h9.webp",
+      "gw-poer.webp",
+      "haval-tank500.webp",
+      "haval-h9.jpg",
+      "gw-poer.jpg",
+      "jac-t8-essence.jpg",
+      "changan-uni-k-4x2.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "25 véhicules au PK4",
+     "words": 4,
+     "chars": 19,
+     "lines": 2,
+     "size": 44,
+     "vw": 11.3,
+     "font": "Manrope",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 192,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "25 véhicules au PK4",
+     "words": 4,
+     "lines": 2,
+     "size": 44,
+     "font": "Manrope"
+    },
+    "headings": [
+     {
+      "text": "25 véhicules au PK4",
+      "words": 4,
+      "chars": 19,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 192,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Tout le parc du PK4, d’un seul coup d’œil",
+      "words": 9,
+      "chars": 41,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 1236,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Budget maximum, en francs CFA Jusqu’à 33 000 000 FCFA",
+      "words": 10,
+      "chars": 53,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1421,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Onze marques, un seul interlocuteur",
+      "words": 5,
+      "chars": 35,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5604,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Un véhicule acheté ici reste suivi ici",
+      "words": 7,
+      "chars": 38,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 7004,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Un showroom, une équipe, depuis dix-sept ans",
+      "words": 7,
+      "chars": 44,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 8382,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Deux clients, en leurs mots",
+      "words": 5,
+      "chars": 27,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 600,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9262,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "D",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 10035,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "On vous rappelle depuis le PK4",
+      "words": 6,
+      "chars": 30,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.64,
+      "top": 10443,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Delta Motors",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 12139,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Venir au showroom",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.55,
+      "top": 12274,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "DM Sans",
+       "share": 0.81,
+       "mono": false
+      },
+      {
+       "family": "Manrope",
+       "share": 0.19,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      16,
+      17,
+      20,
+      27,
+      28,
+      44,
+      52
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "DM Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 19.8
+     },
+     "measureChars": 30,
+     "max": {
+      "size": 52,
+      "vw": 13.3,
+      "font": "Manrope",
+      "text": "Delta Motors"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.08,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f2f3f5",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0a0a0a",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#f2f3f5",
+       "top": 568,
+       "hsl": {
+        "h": 220,
+        "s": 0.13,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 8116,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#005caf",
+       "top": 10207,
+       "hsl": {
+        "h": 208,
+        "s": 1,
+        "l": 0.34
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a0a0a",
+       "share": 0.42
+      },
+      {
+       "color": "#5a6068",
+       "share": 0.18
+      },
+      {
+       "color": "#d9dcdf",
+       "share": 0.17
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.16
+      },
+      {
+       "color": "#003b70",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#5a6068"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 17,
+     "inHero": 4,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au parc",
+      "Voir le parc",
+      "Écrire à un conseiller",
+      "Haval H9"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 15,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.21
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 1172,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "dm sans",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/desktop-page-01.jpg",
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/desktop-page-02.jpg",
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/desktop-page-03.jpg"
+   ]
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/tablet-page-01.jpg",
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/tablet-page-02.jpg"
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/mobile-page-01.jpg",
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect/mobile-page-02.jpg"
+   ]
+  }
+ ]
+}

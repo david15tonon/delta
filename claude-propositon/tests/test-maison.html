@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>test maison</title></head><body style="margin:0">
+<iframe id="f" src="/index.html" style="height:9000px;border:0"></iframe>
+<pre id="out">…</pre>
+<script>
+/* Alignement de la section « La maison ». Trois choses se vérifient mal à l'œil
+   et se cassent en silence : les trois colonnes doivent partir de la même ligne
+   de base (pas du même haut de boîte — les tailles de texte diffèrent), finir au
+   même niveau, et la photo doit rester visible une fois les colonnes empilées. */
+var L = Number(new URL(location.href).searchParams.get('w')) || 1400;
+var f = document.getElementById('f'); f.style.width = L + 'px';
+
+// Un inline-block de hauteur nulle a pour ligne de base son bord bas : son
+// rectangle tombe donc exactement sur la ligne de base du texte qui l'accueille.
+function base(d, el) {
+  var m = d.createElement('span');
+  m.style.cssText = 'display:inline-block;width:0;height:0;overflow:hidden';
+  el.insertBefore(m, el.firstChild);
+  var y = m.getBoundingClientRect().bottom;
+  m.remove();
+  return y;
+}
+
+f.addEventListener('load', function () {
+  var w = this.contentWindow, d = w.document;
+  setTimeout(function () {
+    var s = d.getElementById('maison');
+    var facts = s.querySelector('.about__facts'), text = s.querySelector('.about__text');
+    var fig = s.querySelector('.about__figure'), img = s.querySelector('.about__media img');
+    // Empilé = les repères sont sur un rang au-dessus du texte. Comparer les
+    // « top » ne marche pas : l'alignement sur la ligne de base décale
+    // volontairement les repères de quelques pixels vers le bas.
+    var empile = facts.getBoundingClientRect().bottom <= text.getBoundingClientRect().top + 1;
+    var r = img.getBoundingClientRect();
+    var out = [];
+    function ok(n, c, det) { out.push((c ? 'OK   ' : 'ECHEC') + ' | ' + L + 'px | ' + n + (det ? ' | ' + det : '')); }
+
+    ok('la photo est visible', r.width > 40 && r.height > 40, Math.round(r.width) + 'x' + Math.round(r.height) + ' ratio ' + (r.width / r.height).toFixed(2));
+
+    if (empile) {
+      ok('colonnes empilées : alignement en colonne sans objet', true, 'ignoré');
+    } else {
+      var eb = Math.round(base(d, facts.querySelector('b')) - base(d, text.querySelector('h2')));
+      ok('repères et titre sur la même ligne de base', eb === 0, 'écart ' + eb + 'px');
+      var ebas = Math.round(fig.getBoundingClientRect().bottom - text.getBoundingClientRect().bottom);
+      ok('texte et photo finissent au même niveau', Math.abs(ebas) <= 1, 'écart ' + ebas + 'px');
+    }
+    document.getElementById('out').textContent = out.join('\n');
+  }, 700);
+});
+</script></body></html>

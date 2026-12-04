@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Photo du véhicule à venir">
+  <rect width="800" height="600" fill="#FFFFFF"/>
+  <g fill="none" stroke="#AAB3BD" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M206 342h388M226 342l34-74a34 34 0 0 1 31-20h218a34 34 0 0 1 31 20l34 74"/>
+    <path d="M206 342a26 26 0 0 0-26 26v44h440v-44a26 26 0 0 0-26-26"/>
+    <circle cx="258" cy="412" r="34"/>
+    <circle cx="542" cy="412" r="34"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="DM Sans, Segoe UI, sans-serif" font-size="26" font-weight="600" fill="#555D66">Photo à venir</text>
+  <rect x="300" y="528" width="200" height="2" fill="#D4AF37"/>
+</svg>

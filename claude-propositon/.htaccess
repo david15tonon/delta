@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Rediriger index.html vers la racine
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Rediriger contact.html vers /contact (optionnel, si tu veux canoniser l’URL)
+RewriteRule ^contact\.html$ /contact [R=301,L]
+
+# Si l’URL demandée n’est pas un dossier et que le fichier .html existe, le servir
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]

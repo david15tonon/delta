@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>test</title></head><body>
+<iframe id="f" src="/index.html" width="1300" height="2400"></iframe>
+<pre id="out">en cours…</pre>
+<script>
+var out = [];
+function ok(n, c, d) { out.push((c ? 'OK   ' : 'ECHEC') + ' | ' + n + (d ? ' | ' + d : '')); }
+document.getElementById('f').addEventListener('load', function () {
+  var w = this.contentWindow, d = w.document;
+  // le test ne doit pas réellement ouvrir WhatsApp : on neutralise la navigation
+  d.addEventListener('click', function (e) { if (e.target.closest('a[href]')) { e.preventDefault(); } }, true);
+
+  setTimeout(function () {
+    var cards = d.querySelectorAll('.sheet__item[data-vehicle]');
+    ok('25 cartes', cards.length === 25, cards.length + ' cartes');
+    ok('chaque carte a WhatsApp + fiche',
+       d.querySelectorAll('.sheet__item .sheet__wa').length === 25 &&
+       d.querySelectorAll('.sheet__item .sheet__more').length === 25);
+
+    var modal = d.getElementById('vehicle-modal');
+
+    // 1. le bouton WhatsApp n'ouvre pas la fiche
+    d.querySelector('.sheet__item .sheet__wa').click();
+    ok('WhatsApp n\'ouvre pas la fiche', modal.hidden === true);
+
+    // 2. le bouton fiche ouvre bien la fiche
+    d.querySelector('.sheet__item .sheet__more').click();
+    ok('« Voir la fiche » ouvre la fiche', modal.hidden === false,
+       d.querySelector('[data-modal-title]').textContent);
+    d.querySelector('.modal__close').click();
+
+    // 3. une carte sans photo : panneau d'attente, pas d'image morte
+    var sans = d.querySelector('.sheet__frame--await');
+    ok('carte sans photo = panneau de specs', !!sans && sans.querySelectorAll('.await__specs li').length > 0);
+    ok('aucune image distante restante', d.querySelectorAll('.sheet img[src^="http"]').length === 0,
+       d.querySelectorAll('.sheet img[src^="http"]').length + ' restantes');
+
+    // 4. accord des compteurs de marque, à budget plein puis réduit
+    var faute = function () {
+      var mauvais = [];
+      d.querySelectorAll('.chip').forEach(function (c) {
+        var t = c.querySelector('.visually-hidden').textContent;
+        var n = Number(c.querySelector('.chip__count').textContent);
+        var attendu = ', ' + n + ' modèle' + (n > 1 ? 's' : '');
+        if (t !== attendu) { mauvais.push(c.dataset.filter + ' → "' + t + '" (attendu "' + attendu + '")'); }
+      });
+      return mauvais;
+    };
+    ok('accord des compteurs, budget plein', faute().length === 0, faute().join(' ; '));
+
+    var b = d.getElementById('budget');
+    b.value = '9000000';
+    b.dispatchEvent(new w.Event('input', { bubbles: true }));
+    ok('accord des compteurs, budget 9 M', faute().length === 0, faute().join(' ; '));
+    ok('compteurs suivent le budget', d.querySelector('.chip[data-filter="all"] .chip__count').textContent !== '25',
+       'toutes les marques → ' + d.querySelector('.chip[data-filter="all"] .chip__count').textContent);
+
+    // 5. le compteur de résultats reste accordé
+    b.value = '7600000';
+    b.dispatchEvent(new w.Event('input', { bubbles: true }));
+    var c = d.getElementById('sheet-count').textContent;
+    ok('résultat au singulier', /^1 modèle affiché/.test(c), c);
+
+    document.getElementById('out').textContent = out.join('\n');
+  }, 1200);
+});
+</script></body></html>

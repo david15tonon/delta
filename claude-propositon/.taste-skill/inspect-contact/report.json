@@ -1,0 +1,1327 @@
+{
+ "url": "contact.html",
+ "at": "2026-11-14T13:34:57.703Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.69,
+    0.8,
+    1,
+    0.7,
+    0.81,
+    0.93,
+    1
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 1,
+    "transitions": 19,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 6027,
+     "screens": 6.7,
+     "words": 407,
+     "img": 26,
+     "video": 1,
+     "canvas": 0,
+     "svg": 8,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 22,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "dongfeng-shine-gdct-e2.jpg",
+      "dongfeng-forthing-t5-evo.jpg",
+      "jac-camionnette-1090k.jpg",
+      "kaiyi-x3-full.jpg",
+      "jac-t8-diesel.jpg",
+      "haval-tank500.jpg",
+      "exeed-rx.jpg",
+      "china-ruive-r4l.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "Parler à un conseiller",
+     "words": 4,
+     "chars": 22,
+     "lines": 1,
+     "size": 83.5,
+     "vw": 5.8,
+     "font": "Manrope",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.53,
+     "top": 254,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Parler à un conseiller",
+     "words": 4,
+     "lines": 1,
+     "size": 83.5,
+     "font": "Manrope"
+    },
+    "headings": [
+     {
+      "text": "Parler à un conseiller",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 83.5,
+      "vw": 5.8,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 254,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Quatre façons de nous joindre",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 709,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Écrivez-nous, on vous répond",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 1797,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Le showroom est sur la route de Porto-Novo",
+      "words": 8,
+      "chars": 42,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 2854,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Les questions qui reviennent",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 4694,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Venir au showroom",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.21,
+      "top": 5743,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Delta Motors",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 112,
+      "vw": 7.8,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 5821,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "DM Sans",
+       "share": 0.82,
+       "mono": false
+      },
+      {
+       "family": "Manrope",
+       "share": 0.18,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      19,
+      24,
+      38,
+      84,
+      112
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "DM Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 19.8
+     },
+     "measureChars": 88,
+     "max": {
+      "size": 112,
+      "vw": 7.8,
+      "font": "Manrope",
+      "text": "Delta Motors"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f2f3f5",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0a0a0a",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#005caf",
+       "top": 1543,
+       "hsl": {
+        "h": 208,
+        "s": 1,
+        "l": 0.34
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 3446,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f2f3f5",
+       "top": 5405,
+       "hsl": {
+        "h": 220,
+        "s": 0.13,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a0a0a",
+       "share": 0.43
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.26
+      },
+      {
+       "color": "#d9dcdf",
+       "share": 0.16
+      },
+      {
+       "color": "#5a6068",
+       "share": 0.11
+      },
+      {
+       "color": "#003b70",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#005caf",
+      "hsl": {
+       "h": 208,
+       "s": 1,
+       "l": 0.34
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au contenu",
+      "+229 01 96 11 73 24"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 24,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 148
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 551,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "dm sans",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.87,
+    0.91,
+    0.88,
+    0.93,
+    0.87,
+    1
+   ],
+   "motion": {
+    "elements": 19,
+    "css": 1,
+    "transitions": 18,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5822,
+     "screens": 5.7,
+     "words": 407,
+     "img": 26,
+     "video": 1,
+     "canvas": 0,
+     "svg": 8,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "dongfeng-shine-gdct-e2.jpg",
+      "dongfeng-forthing-t5-evo.jpg",
+      "jac-camionnette-1090k.jpg",
+      "kaiyi-x3-full.jpg",
+      "jac-t8-diesel.jpg",
+      "haval-tank500.jpg",
+      "exeed-rx.jpg",
+      "dongfeng-shine-gdct-e2.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "Parler à un conseiller",
+     "words": 4,
+     "chars": 22,
+     "lines": 2,
+     "size": 84.5,
+     "vw": 11,
+     "font": "Manrope",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 181,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Parler à un conseiller",
+     "words": 4,
+     "lines": 2,
+     "size": 84.5,
+     "font": "Manrope"
+    },
+    "headings": [
+     {
+      "text": "Parler à un conseiller",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 84.5,
+      "vw": 11,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 181,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Quatre façons de nous joindre",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 962,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Écrivez-nous, on vous répond",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 2055,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Le showroom est sur la route de Porto-Novo",
+      "words": 8,
+      "chars": 42,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 3000,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Les questions qui reviennent",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 4231,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Delta Motors",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.5,
+      "top": 5446,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Venir au showroom",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 5618,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "DM Sans",
+       "share": 0.82,
+       "mono": false
+      },
+      {
+       "family": "Manrope",
+       "share": 0.18,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      16,
+      17,
+      20,
+      27,
+      69,
+      85
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "DM Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 19.8
+     },
+     "measureChars": 87,
+     "max": {
+      "size": 84.5,
+      "vw": 11,
+      "font": "Manrope",
+      "text": "Parler à un conseiller"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f2f3f5",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0a0a0a",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#005caf",
+       "top": 1801,
+       "hsl": {
+        "h": 208,
+        "s": 1,
+        "l": 0.34
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 4147,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f2f3f5",
+       "top": 4815,
+       "hsl": {
+        "h": 220,
+        "s": 0.13,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a0a0a",
+       "share": 0.43
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.26
+      },
+      {
+       "color": "#d9dcdf",
+       "share": 0.16
+      },
+      {
+       "color": "#5a6068",
+       "share": 0.11
+      },
+      {
+       "color": "#003b70",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#005caf",
+      "hsl": {
+       "h": 208,
+       "s": 1,
+       "l": 0.34
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au contenu",
+      "+229 01 96 11 73 24"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 24,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 4823
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 856,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "dm sans",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.94,
+    0.85,
+    0.87,
+    0.83,
+    0.84,
+    1,
+    0.93,
+    1
+   ],
+   "motion": {
+    "elements": 20,
+    "css": 1,
+    "transitions": 19,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6156,
+     "screens": 7.3,
+     "words": 401,
+     "img": 26,
+     "video": 1,
+     "canvas": 0,
+     "svg": 8,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "dongfeng-shine-gdct-e2.jpg",
+      "dongfeng-forthing-t5-evo.jpg",
+      "kaiyi-x3-full.jpg",
+      "haval-tank500.jpg",
+      "exeed-rx.jpg",
+      "dongfeng-shine-gdct-e2.jpg",
+      "dongfeng-forthing-t5-evo.jpg",
+      "kaiyi-x3-full.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "Parler à un conseiller",
+     "words": 4,
+     "chars": 22,
+     "lines": 2,
+     "size": 44,
+     "vw": 11.3,
+     "font": "Manrope",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.88,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 192,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Parler à un conseiller",
+     "words": 4,
+     "lines": 2,
+     "size": 44,
+     "font": "Manrope"
+    },
+    "headings": [
+     {
+      "text": "Parler à un conseiller",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.88,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 192,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Quatre façons de nous joindre",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 865,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Écrivez-nous, on vous répond",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 1995,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Le showroom est sur la route de Porto-Novo",
+      "words": 8,
+      "chars": 42,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 2962,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Les questions qui reviennent",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 4130,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Delta Motors",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 5818,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Venir au showroom",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Manrope",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.55,
+      "top": 5952,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "DM Sans",
+       "share": 0.82,
+       "mono": false
+      },
+      {
+       "family": "Manrope",
+       "share": 0.18,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      16,
+      17,
+      20,
+      27,
+      44,
+      52
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "DM Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 19.8
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 52,
+      "vw": 13.3,
+      "font": "Manrope",
+      "text": "Delta Motors"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f2f3f5",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0a0a0a",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#005caf",
+       "top": 1781,
+       "hsl": {
+        "h": 208,
+        "s": 1,
+        "l": 0.34
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 3371,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f2f3f5",
+       "top": 4848,
+       "hsl": {
+        "h": 220,
+        "s": 0.13,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#0a0a0a",
+       "share": 0.43
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.25
+      },
+      {
+       "color": "#d9dcdf",
+       "share": 0.16
+      },
+      {
+       "color": "#5a6068",
+       "share": 0.11
+      },
+      {
+       "color": "#003b70",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#005caf",
+      "hsl": {
+       "h": 208,
+       "s": 1,
+       "l": 0.34
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Aller au contenu"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": false,
+     "height": 801,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "dm sans",
+     "manrope"
+    ]
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/desktop-fold.jpg",
+   "pages": [
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/desktop-page-01.jpg",
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/desktop-page-02.jpg"
+   ]
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/tablet-fold.jpg",
+   "pages": [
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/tablet-page-01.jpg"
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/mobile-fold.jpg",
+   "pages": [
+    "/home/fr3n3t/Documents/.workspace/delta-motors/claude-propositon/.taste-skill/inspect-contact/mobile-page-01.jpg"
+   ]
+  }
+ ]
+}

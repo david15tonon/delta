@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0">
+<iframe id="f" src="/index.html?marque=dongfeng" style="border:0;height:3200px"></iframe>
+<pre id="out">…</pre>
+<script>
+var L = Number(new URL(location.href).searchParams.get('w')) || 390;
+var f = document.getElementById('f');
+f.style.width = L + 'px';
+f.addEventListener('load', function () {
+  var d = f.contentWindow.document;
+  setTimeout(function () {
+    var fr = d.querySelector('.sheet__item[data-vehicle="dongfeng-shine-max"] .sheet__frame--await');
+    var li = fr.querySelector('.await__specs li');
+    var flag = fr.querySelector('.sheet__flag');
+    var cartes = [].slice.call(d.querySelectorAll('.sheet__item:not([hidden])'));
+    var larg = Array.from(new Set(cartes.map(function (c) { return Math.round(c.getBoundingClientRect().width); })));
+    document.getElementById('out').textContent =
+      L + 'px | cadre ' + fr.clientHeight + ' contenu ' + fr.scrollHeight +
+      ' | debordement ' + (fr.scrollHeight > fr.clientHeight + 1 ? 'OUI' : 'non') +
+      ' | pastille sur texte ' + (flag.getBoundingClientRect().bottom > li.getBoundingClientRect().top + 1 ? 'OUI' : 'non') +
+      ' | largeurs de carte ' + larg.join(',') + (larg.length <= 2 ? ' OK' : ' ECHEC');
+  }, 600);
+});
+</script></body></html>

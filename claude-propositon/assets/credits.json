@@ -1,0 +1,50 @@
+[
+ {
+  "file": "assets/a-street-in-cotonou-benin.jpg",
+  "media": "image",
+  "ref": "commons:104323300",
+  "title": "A street in Cotonou, Bénin",
+  "creator": "Yhaou",
+  "creatorUrl": null,
+  "date": "2001-11-16",
+  "license": "CC BY-SA 4.0",
+  "licenseCode": "by-sa",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creditRequired": true,
+  "page": "https://commons.wikimedia.org/wiki/File:A_street_in_Cotonou,_B%C3%A9nin.jpg",
+  "via": "Wikimedia Commons",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/A_street_in_Cotonou%2C_B%C3%A9nin.jpg/1920px-A_street_in_Cotonou%2C_B%C3%A9nin.jpg",
+  "width": 1920,
+  "height": 1440,
+  "bytes": 453212,
+  "credit": "\"A street in Cotonou, Bénin\" by Yhaou, CC BY-SA 4.0, via Wikimedia Commons",
+  "notes": [
+   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+  ],
+  "saved": "2026-11-13T13:42:51.954Z"
+ },
+ {
+  "file": "assets/cotonou-benin-on-the-street.jpg",
+  "media": "image",
+  "ref": "commons:22927769",
+  "title": "Cotonou, Benin, on the street",
+  "creator": "Sophie Graubert",
+  "creatorUrl": null,
+  "date": "2009-08-05",
+  "license": "CC BY-SA 3.0",
+  "licenseCode": "by-sa",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "creditRequired": true,
+  "page": "https://commons.wikimedia.org/wiki/File:Cotonou,_Benin,_on_the_street.JPG",
+  "via": "Wikimedia Commons",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cotonou%2C_Benin%2C_on_the_street.JPG/1920px-Cotonou%2C_Benin%2C_on_the_street.JPG",
+  "width": 1920,
+  "height": 1440,
+  "bytes": 464113,
+  "credit": "\"Cotonou, Benin, on the street\" by Sophie Graubert, CC BY-SA 3.0, via Wikimedia Commons",
+  "notes": [
+   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
+  ],
+  "saved": "2026-11-13T13:43:11.624Z"
+ }
+]
