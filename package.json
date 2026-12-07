@@ -1,0 +1,9 @@
+{
+  "name": "delta-motors",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine Delta Motors (Cotonou) — statique, avec une fonction serverless pour les formulaires.",
+  "engines": {
+    "node": "22.x"
+  }
+}

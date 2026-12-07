@@ -104,8 +104,11 @@
 
       fetch(form.getAttribute('action'), {
         method: 'POST',
-        body: new FormData(form),
-        headers: { 'X-Requested-With': 'fetch' }
+        body: new URLSearchParams(new FormData(form)).toString(),
+        headers: {
+          'X-Requested-With': 'fetch',
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'
+        }
       })
         .then(function (res) { return res.json().catch(function () { return { ok: res.ok }; }); })
         .then(function (data) {

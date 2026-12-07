@@ -36,7 +36,7 @@
 <header class="hero on-field" id="haut">
   <div class="wrap">
     <nav class="topbar" aria-label="Navigation principale">
-      <a class="topbar__logo" href="index.html"><img src="assets/img/logo-delta-blanc.png" alt="Delta Motors, accueil" width="196" height="240"></a>
+      <a class="topbar__logo" href="/"><img src="assets/img/logo-delta-blanc.png" alt="Delta Motors, accueil" width="196" height="240"></a>
       <ul class="topbar__links">
         <li><a href="#parc">Le parc</a></li>
         <li><a href="#catalogue">Catalogue</a></li>
@@ -44,7 +44,7 @@
         <li><a href="#marques">Les marques</a></li>
         <li><a href="#atelier">L’atelier</a></li>
         <li><a href="#maison">La maison</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="/contact">Contact</a></li>
       </ul>
       <a class="topbar__tel" href="tel:+2290196117324" aria-label="Appeler le showroom, +229 01 96 11 73 24"><svg aria-hidden="true"><use href="#i-phone"></use></svg><span>+229 01 96 11 73 24</span></a>
     </nav>
@@ -1272,9 +1272,9 @@
     <div class="wrap">
       <h2 class="t-head enter">On vous rappelle depuis le PK4</h2>
 
-      <form class="callback enter" data-callback-form action="send-mail.php" method="post" novalidate>
+      <form class="callback enter" data-callback-form action="/api/send-mail" method="post" novalidate>
         <input type="hidden" name="type" value="rappel">
-        <input type="hidden" name="retour" value="index.html">
+        <input type="hidden" name="retour" value="/">
         <div class="callback__cell">
           <label class="visually-hidden" for="rappel-nom">Votre nom</label>
           <input type="text" id="rappel-nom" name="nom" placeholder="Votre nom" autocomplete="name" required>
@@ -1319,7 +1319,7 @@
     <a href="#marques">Les marques</a>
     <a href="#atelier">Services et atelier</a>
     <a href="#maison">La maison</a>
-    <a href="contact.html">Contact et accès</a>
+    <a href="/contact">Contact et accès</a>
   </nav>
 
   <div class="tile tile--where">
@@ -1342,7 +1342,7 @@
     <p>Delta Motors</p>
   </div>
 
-  <a class="tile tile--invite" href="contact.html">
+  <a class="tile tile--invite" href="/contact">
     <p>Venir au showroom</p>
     <svg aria-hidden="true"><use href="#i-upright"></use></svg>
   </a>

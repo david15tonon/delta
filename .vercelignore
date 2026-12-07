@@ -1,0 +1,5 @@
+# Artefacts de conception et de test : inutiles en production
+.taste-skill/
+tests/
+scripts/
+tasks/
